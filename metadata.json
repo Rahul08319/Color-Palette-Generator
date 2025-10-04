@@ -1,0 +1,5 @@
+{
+  "name": "Color Palette Generator",
+  "description": "Generate beautiful color palettes from a mood or an image. Perfect for designers looking for inspiration.",
+  "requestFramePermissions": []
+}
